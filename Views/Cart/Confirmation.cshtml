@@ -1,0 +1,3 @@
+@model Order
+@{ ViewData["Title"]="Order confirmed"; }
+<main class="container"><div class="form-page"><h1>Thank you for your order!</h1><p>Your order <strong>#ET-@Model.Id.ToString("D5")</strong> has been placed.</p><p>Status: <span class="pill">@Model.Status</span></p><p>Payment: Cash on Delivery (pending)</p><p>Total: Rs.@Model.TotalAmount.ToString("N2")</p><a asp-controller="Orders" asp-action="Index">View my orders</a></div></main>

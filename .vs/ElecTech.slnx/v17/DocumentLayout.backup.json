@@ -1,0 +1,139 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\wwwroot\\js\\prototype.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:wwwroot\\js\\prototype.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "style.css",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\style.css",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\wwwroot\\css\\style.css",
+              "RelativeToolTip": "wwwroot\\css\\style.css",
+              "ViewState": "AgIAAK4FAAAAAAAAAAAAAL8FAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-12-05T07:20:38.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-05T06:56:14.165Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "prototype.js",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\wwwroot\\js\\prototype.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\prototype.js",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\wwwroot\\js\\prototype.js",
+              "RelativeToolTip": "wwwroot\\js\\prototype.js",
+              "ViewState": "AgIAAIIDAAAAAAAAAAAAAJECAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2026-12-05T06:56:11.346Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T06:55:46.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T06:55:39.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-05T06:54:15.595Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-05T06:51:57.372Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

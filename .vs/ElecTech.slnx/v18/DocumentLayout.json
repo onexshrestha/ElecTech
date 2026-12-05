@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\compare\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\compare\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\cart\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\cart\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\cart\\checkout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\home\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:data\\dbinitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\orders\\track.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\orders\\track.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\wishlist\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|c:\\users\\nitrov 3050\\downloads\\electech_mvc_mysql\\electech_mvc\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{571BBEED-5E23-5F82-8214-82E1D15A0B41}|ElecTech.csproj|solutionrelative:views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DbInitializer.cs",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Data\\DbInitializer.cs",
+              "RelativeDocumentMoniker": "Data\\DbInitializer.cs",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Data\\DbInitializer.cs",
+              "RelativeToolTip": "Data\\DbInitializer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T07:20:24.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Home\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Details.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Home\\Details.cshtml",
+              "RelativeToolTip": "Views\\Home\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAACdAwAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:06:32.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Checkout.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Cart\\Checkout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Checkout.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Cart\\Checkout.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Checkout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:10:00.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Cart\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Cart\\Confirmation.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAtAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:11:03.39Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Compare\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Compare\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Compare\\Index.cshtml",
+              "RelativeToolTip": "Views\\Compare\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAABnAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:11:42.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAADuAwAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:08:12.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAswAgAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T06:45:30.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:14:32.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:16:57.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Orders.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA8AQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:17:32.807Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Orders\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Orders\\Index.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABhAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:13:34.577Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Track.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Orders\\Track.cshtml",
+              "RelativeDocumentMoniker": "Views\\Orders\\Track.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Orders\\Track.cshtml",
+              "RelativeToolTip": "Views\\Orders\\Track.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAClAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:14:01.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Wishlist\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Wishlist\\Index.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Wishlist\\Index.cshtml",
+              "RelativeToolTip": "Views\\Wishlist\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAYAQAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:16:07.635Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Admin\\Products.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Products.cshtml",
+              "ToolTip": "C:\\Users\\NITROV 3050\\Downloads\\ElecTech_MVC_MySQL\\ElecTech_MVC\\Views\\Admin\\Products.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Products.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAACXAgAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-04T07:18:30.21Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

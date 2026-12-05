@@ -1,0 +1,3 @@
+@model IEnumerable<Order>
+@{ ViewData["Title"]="My Orders"; }
+<main class="container"><div class="form-page"><h1>My Orders</h1>@if(!Model.Any()){<p>You have not placed any orders yet.</p>}else{<table class="data"><tr><th>Order</th><th>Date</th><th>Total</th><th>Status</th><th></th></tr>@foreach(var o in Model){<tr><td>#ET-@o.Id.ToString("D5")</td><td>@o.CreatedAt.ToLocalTime().ToString("dd MMM yyyy")</td><td>Rs.@o.TotalAmount</td><td>@o.Status</td><td><a asp-action="Track" asp-route-id="@o.Id">Track</a></td></tr>}</table>}</div></main>

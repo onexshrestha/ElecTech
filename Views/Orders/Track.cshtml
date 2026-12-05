@@ -1,0 +1,3 @@
+@model Order
+@{ ViewData["Title"]="Track Order"; }
+<main class="container"><div class="form-page"><h1>Track Order #ET-@Model.Id.ToString("D5")</h1><p>Placed: @Model.CreatedAt.ToLocalTime()</p><div class="track"><div class="step"><i class="dot"></i><strong>Order placed</strong></div><div class="step"><i class="dot"></i><strong>Current status: @Model.Status</strong></div></div><h3>Items</h3>@foreach(var i in Model.Items){<p>@i.ProductName × @i.Quantity</p>}<p>Total: Rs.@Model.TotalAmount</p></div></main>
