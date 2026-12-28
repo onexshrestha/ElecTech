@@ -1,3 +1,0 @@
-wwwroot\js\prototype.js
-wwwroot\js\site.js
-wwwroot\css\style.css

@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build files
+bin/
+obj/
+
+# User-specific files
+*.userosscache
+*.sln.docstates
+
+# Temporary files
+*.tmp
+*.log
