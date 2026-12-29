@@ -1,3 +1,112 @@
-@model Product
-@{ ViewData["Title"]=Model.Id==0?"Add Product":"Edit Product"; }
-<main class="container"><div class="form-page"><h1>@ViewData["Title"]</h1><form asp-action="SaveProduct" method="post"><input type="hidden" asp-for="Id"/><div asp-validation-summary="All"></div><label asp-for="Name"></label><input asp-for="Name" class="form-control"/><label>Category</label><select asp-for="CategoryId" asp-items="ViewBag.Categories" class="form-control"></select><label asp-for="Brand"></label><input asp-for="Brand" class="form-control"/><label asp-for="Price"></label><input asp-for="Price" class="form-control"/><label asp-for="Rating"></label><input asp-for="Rating" class="form-control"/><label asp-for="Stock"></label><input asp-for="Stock" class="form-control"/><label asp-for="Description"></label><textarea asp-for="Description" class="form-control"></textarea><label asp-for="ImageUrl"></label><input asp-for="ImageUrl" class="form-control"/><label asp-for="SpecificationsJson">Specifications (JSON)</label><textarea asp-for="SpecificationsJson" class="form-control"></textarea><label><input asp-for="IsFeatured"/> Featured product</label><button type="submit">Save product</button></form></div></main>
+@model ElecTech.Models.Product
+
+@{
+    ViewData["Title"] = Model.Id == 0 ? "Add Product" : "Edit Product";
+}
+
+<main class="container">
+    <div class="form-page">
+
+        <h1>@ViewData["Title"]</h1>
+
+        <form asp-action="SaveProduct"
+              method="post"
+              enctype="multipart/form-data">
+
+            <input type="hidden" asp-for="Id" />
+            <input type="hidden" asp-for="ImageUrl" />
+
+            <div asp-validation-summary="All" class="text-danger"></div>
+
+            <label asp-for="Name"></label>
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name" class="text-danger"></span>
+
+            <label>Category</label>
+            <select asp-for="CategoryId"
+                    asp-items="ViewBag.Categories"
+                    class="form-control">
+            </select>
+
+            <label asp-for="Brand"></label>
+            <input asp-for="Brand" class="form-control" />
+
+            <label asp-for="Price"></label>
+            <input asp-for="Price" class="form-control" />
+
+            <label asp-for="Rating"></label>
+            <input asp-for="Rating" class="form-control" />
+
+            <label asp-for="Stock"></label>
+            <input asp-for="Stock" class="form-control" />
+
+            <label asp-for="Description"></label>
+            <textarea asp-for="Description" class="form-control"></textarea>
+
+            <hr />
+
+            <h3>Product Image</h3>
+
+            @if (!string.IsNullOrEmpty(Model.ImageUrl))
+            {
+                <p>Current image:</p>
+
+                <img id="imagePreview"
+                     src="@Model.ImageUrl"
+                     alt="Current product image"
+                     style="width:180px;height:180px;object-fit:contain;border:1px solid #ddd;border-radius:8px;padding:5px;" />
+            }
+            else
+            {
+                <img id="imagePreview"
+                     src=""
+                     alt="Image preview"
+                     style="display:none;width:180px;height:180px;object-fit:contain;border:1px solid #ddd;border-radius:8px;padding:5px;" />
+            }
+
+            <label for="imageFile">Choose Product Image</label>
+
+            <input type="file"
+                   id="imageFile"
+                   name="imageFile"
+                   class="form-control"
+                   accept=".jpg,.jpeg,.png,.webp,image/jpeg,image/png,image/webp" />
+
+            <small class="text-muted">
+                Supported formats: JPG, JPEG, PNG, WEBP. Maximum size: 5 MB.
+            </small>
+
+            <label asp-for="SpecificationsJson">
+                Specifications (JSON)
+            </label>
+
+            <textarea asp-for="SpecificationsJson"
+                      class="form-control"></textarea>
+
+            <label>
+                <input asp-for="IsFeatured" />
+                Featured product
+            </label>
+
+            <button type="submit">Save product</button>
+
+        </form>
+
+    </div>
+</main>
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+
+    <script>
+        document.getElementById("imageFile").addEventListener("change", function (event) {
+            const file = event.target.files[0];
+            const preview = document.getElementById("imagePreview");
+
+            if (file) {
+                preview.src = URL.createObjectURL(file);
+                preview.style.display = "block";
+            }
+        });
+    </script>
+}
