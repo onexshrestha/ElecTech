@@ -1489,3 +1489,22 @@ footer {
     padding: 12px;
     display: block;
 }
+.admin-dashboard-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+@media (max-width: 576px) {
+    .admin-dashboard-actions {
+        flex-direction: column;
+    }
+
+        .admin-dashboard-actions .action-btn {
+            display: block;
+            width: 100%;
+            text-align: center;
+            box-sizing: border-box;
+        }
+}
