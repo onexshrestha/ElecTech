@@ -1,0 +1,364 @@
+﻿@{
+    ViewData["Title"] = "Help Center";
+}
+
+<main class="container">
+    <section class="help-center">
+
+        <div class="help-hero">
+            <h1>How can we help you?</h1>
+            <p>Find answers to your questions about shopping at ElecTech.</p>
+
+            <div class="help-search">
+                <input type="text"
+                       id="faqSearch"
+                       placeholder="Search for help... (e.g. order, return, payment)" />
+                <button type="button" id="clearSearch">Clear</button>
+            </div>
+        </div>
+
+        <div class="faq-section">
+            <h2>Frequently Asked Questions</h2>
+            <p class="muted">Find quick answers to common questions.</p>
+
+            <div id="faqList">
+
+                <details class="faq-item">
+                    <summary>How can I create an account?</summary>
+                    <p>
+                        Select the Account or Register option and provide
+                        the required information to create your ElecTech account.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How can I place an order?</summary>
+                    <p>
+                        Browse products, select the product you want,
+                        add it to your cart and proceed to checkout.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How can I track my order?</summary>
+                    <p>
+                        Visit the Track Order section to check your order
+                        information and current status.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How can I add a product to my wishlist?</summary>
+                    <p>
+                        Open a product and select Add to Wishlist.
+                        You can view your saved products from the Wishlist page.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>How can I compare products?</summary>
+                    <p>
+                        Use the Compare feature to compare available product
+                        specifications and make a better purchasing decision.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What payment methods are supported?</summary>
+                    <p>
+                        Available payment methods are displayed during checkout.
+                        Please check the checkout page for currently supported options.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Can I cancel or return an order?</summary>
+                    <p>
+                        Please review the Shipping and Returns page for
+                        information about return conditions and procedures.
+                    </p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>What should I do if I receive a damaged product?</summary>
+                    <p>
+                        Contact ElecTech support and provide your order
+                        information and details about the damaged product.
+                    </p>
+                </details>
+
+            </div>
+
+            <p id="noFaqResults" style="display:none;">
+                No matching questions found. Try another search.
+            </p>
+        </div>
+
+        <!-- Contact Support Section -->
+        <div class="contact-support">
+            <h2>Contact Support</h2>
+            <p class="muted">
+                Couldn't find your answer? Send us a message and our support
+                team will review your request.
+            </p>
+
+            @if (TempData["SupportSuccess"] != null)
+            {
+                <div class="alert alert-success">
+                    @TempData["SupportSuccess"]
+                </div>
+            }
+
+            @if (TempData["SupportError"] != null)
+            {
+                <div class="alert alert-danger">
+                    @TempData["SupportError"]
+                </div>
+            }
+
+            <form asp-controller="Home"
+                  asp-action="ContactSupport"
+                  method="post"
+                  class="support-form">
+
+                @Html.AntiForgeryToken()
+
+                <div class="support-form-group">
+                    <label for="Name">Your Name</label>
+                    <input type="text"
+                           id="Name"
+                           name="Name"
+                           maxlength="100"
+                           placeholder="Enter your name"
+                           required />
+                </div>
+
+                <div class="support-form-group">
+                    <label for="Email">Email Address</label>
+                    <input type="email"
+                           id="Email"
+                           name="Email"
+                           maxlength="150"
+                           placeholder="Enter your email"
+                           required />
+                </div>
+
+                <div class="support-form-group">
+                    <label for="Subject">Subject</label>
+                    <input type="text"
+                           id="Subject"
+                           name="Subject"
+                           maxlength="150"
+                           placeholder="What do you need help with?"
+                           required />
+                </div>
+
+                <div class="support-form-group">
+                    <label for="Message">Your Message</label>
+                    <textarea id="Message"
+                              name="Message"
+                              rows="5"
+                              maxlength="2000"
+                              placeholder="Describe your issue..."
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="support-submit">
+                    Send Message
+                </button>
+            </form>
+        </div>
+
+        <div class="help-bottom">
+            <h2>Still need help?</h2>
+            <p>Visit our Shipping and Returns page for more information.</p>
+
+            <a asp-controller="Home"
+               asp-action="ShippingReturns"
+               class="action-btn">
+                Shipping and Returns
+            </a>
+        </div>
+
+    </section>
+</main>
+
+<style>
+    .help-center {
+        max-width: 900px;
+        margin: 35px auto;
+    }
+
+    .help-hero {
+        text-align: center;
+        padding: 40px 20px;
+        background: #f5f3ff;
+        border-radius: 16px;
+        margin-bottom: 35px;
+    }
+
+        .help-hero h1 {
+            margin-bottom: 10px;
+        }
+
+    .help-search {
+        display: flex;
+        gap: 10px;
+        max-width: 600px;
+        margin: 25px auto 0;
+    }
+
+        .help-search input {
+            flex: 1;
+            min-width: 0;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+        }
+
+        .help-search button {
+            padding: 10px 18px;
+            border: none;
+            border-radius: 8px;
+            background: #6354ed;
+            color: white;
+            cursor: pointer;
+        }
+
+    .faq-section {
+        margin-bottom: 35px;
+    }
+
+    .faq-item {
+        border: 1px solid #e5e5eb;
+        border-radius: 10px;
+        margin: 12px 0;
+        padding: 16px;
+        background: white;
+    }
+
+        .faq-item summary {
+            font-weight: 600;
+            cursor: pointer;
+        }
+
+        .faq-item p {
+            margin: 14px 0 0;
+            color: #687080;
+            line-height: 1.6;
+        }
+
+    .contact-support {
+        margin-bottom: 35px;
+        padding: 30px;
+        background: #f8f8fb;
+        border-radius: 14px;
+    }
+
+    .support-form {
+        max-width: 650px;
+        margin: 25px auto 0;
+    }
+
+    .support-form-group {
+        margin-bottom: 18px;
+    }
+
+        .support-form-group label {
+            display: block;
+            font-weight: 600;
+            margin-bottom: 8px;
+        }
+
+        .support-form-group input,
+        .support-form-group textarea {
+            width: 100%;
+            padding: 13px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font: inherit;
+            box-sizing: border-box;
+        }
+
+        .support-form-group textarea {
+            resize: vertical;
+        }
+
+    .support-submit {
+        padding: 12px 22px;
+        border: none;
+        border-radius: 8px;
+        background: #6354ed;
+        color: white;
+        font-weight: 600;
+        cursor: pointer;
+    }
+
+        .support-submit:hover {
+            background: #5142d6;
+        }
+
+    .help-bottom {
+        text-align: center;
+        padding: 30px 20px;
+        background: #f8f8fb;
+        border-radius: 14px;
+    }
+
+    @@media (max-width: 576px) {
+        .help-search {
+            flex-direction: column;
+        }
+
+            .help-search button {
+                width: 100%;
+            }
+
+        .help-hero {
+            padding: 30px 15px;
+        }
+
+        .contact-support {
+            padding: 20px 15px;
+        }
+    }
+</style>
+
+@section Scripts {
+    <script>
+        const faqSearch = document.getElementById("faqSearch");
+        const clearSearch = document.getElementById("clearSearch");
+        const faqItems = document.querySelectorAll(".faq-item");
+        const noResults = document.getElementById("noFaqResults");
+
+        function filterFAQs() {
+            const searchText = faqSearch.value.toLowerCase().trim();
+            let visibleCount = 0;
+
+            faqItems.forEach(item => {
+                const matches = item.textContent
+                    .toLowerCase()
+                    .includes(searchText);
+
+                item.style.display = matches ? "" : "none";
+
+                if (matches) {
+                    visibleCount++;
+                } else {
+                    item.open = false;
+                }
+            });
+
+            noResults.style.display =
+                visibleCount === 0 ? "block" : "none";
+        }
+
+        faqSearch.addEventListener("input", filterFAQs);
+
+        clearSearch.addEventListener("click", () => {
+            faqSearch.value = "";
+            filterFAQs();
+            faqSearch.focus();
+        });
+    </script>
+}

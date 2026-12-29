@@ -1,0 +1,216 @@
+﻿
+@model IEnumerable<ElecTech.Models.SupportMessage>
+
+@{
+    ViewData["Title"] = "Support Messages";
+}
+
+<main class="container">
+    <div class="support-admin-page">
+
+        <div class="support-admin-header">
+            <div>
+                <h1>Customer Support Messages</h1>
+                <p>Manage messages submitted by ElecTech customers.</p>
+            </div>
+
+            <a asp-controller="Admin"
+               asp-action="Index"
+               class="action-btn">
+                Back to Dashboard
+            </a>
+        </div>
+
+        <div class="support-admin-stats">
+            <div class="support-stat">
+                <span>Total Messages</span>
+                <h2>@Model.Count()</h2>
+            </div>
+
+            <div class="support-stat">
+                <span>Unread Messages</span>
+                <h2>@Model.Count(m => !m.IsRead)</h2>
+            </div>
+
+            <div class="support-stat">
+                <span>Read Messages</span>
+                <h2>@Model.Count(m => m.IsRead)</h2>
+            </div>
+        </div>
+
+        @if (!Model.Any())
+        {
+            <div class="empty-support">
+                <h3>No Support Messages Yet</h3>
+                <p>Customer messages will appear here when submitted.</p>
+            </div>
+        }
+        else
+        {
+            <div class="support-table-wrapper">
+                <table class="support-table">
+                    <thead>
+                        <tr>
+                            <th>Customer</th>
+                            <th>Subject</th>
+                            <th>Submitted</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        @foreach (var message in Model)
+                        {
+                            <tr>
+                                <td>
+                                    <strong>@message.Name</strong>
+                                    <small>@message.Email</small>
+                                </td>
+
+                                <td>@message.Subject</td>
+
+                                <td>
+                                    @message.SubmittedAt.ToLocalTime().ToString("dd MMM yyyy, hh:mm tt")
+                                </td>
+
+                                <td>
+                                    @if (message.IsRead)
+                                    {
+                                        <span class="support-status read">Read</span>
+                                    }
+                                    else
+                                    {
+                                        <span class="support-status unread">Unread</span>
+                                    }
+                                </td>
+
+                                <td>
+                                    <a asp-controller="Admin"
+                                       asp-action="SupportMessageDetails"
+                                       asp-route-id="@message.Id"
+                                       class="support-view-btn">
+                                        View
+                                    </a>
+                                </td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        }
+
+    </div>
+</main>
+
+<style>
+    .support-admin-page {
+        max-width: 1100px;
+        margin: 35px auto;
+    }
+
+    .support-admin-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 15px;
+        margin-bottom: 25px;
+    }
+
+    .support-admin-header p {
+        color: #687080;
+    }
+
+    .support-admin-stats {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 18px;
+        margin-bottom: 30px;
+    }
+
+    .support-stat {
+        padding: 22px;
+        background: #f5f3ff;
+        border-radius: 12px;
+    }
+
+    .support-stat span {
+        color: #687080;
+    }
+
+    .support-stat h2 {
+        margin: 10px 0 0;
+    }
+
+    .support-table-wrapper {
+        overflow-x: auto;
+    }
+
+    .support-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+    }
+
+    .support-table th,
+    .support-table td {
+        padding: 15px;
+        text-align: left;
+        border-bottom: 1px solid #e5e5eb;
+    }
+
+    .support-table th {
+        background: #f8f8fb;
+    }
+
+    .support-table td small {
+        display: block;
+        margin-top: 5px;
+        color: #687080;
+    }
+
+    .support-status {
+        display: inline-block;
+        padding: 5px 11px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .support-status.read {
+        background: #e5f5eb;
+        color: #247443;
+    }
+
+    .support-status.unread {
+        background: #fff0d9;
+        color: #986000;
+    }
+
+    .support-view-btn {
+        display: inline-block;
+        padding: 8px 15px;
+        background: #6354ed;
+        color: white;
+        border-radius: 7px;
+        text-decoration: none;
+    }
+
+    .empty-support {
+        text-align: center;
+        padding: 50px 20px;
+        background: #f8f8fb;
+        border-radius: 12px;
+    }
+
+    @@media (max-width: 650px) {
+        .support-admin-header {
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .support-admin-stats {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

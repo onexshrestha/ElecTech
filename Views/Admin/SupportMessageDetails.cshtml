@@ -1,0 +1,209 @@
+﻿
+@model ElecTech.Models.SupportMessage
+
+@{
+    ViewData["Title"] = "Support Message Details";
+}
+
+<main class="container">
+    <div class="support-detail-page">
+
+        <h1>Support Message Details</h1>
+
+        <div class="support-detail-card">
+
+            <div class="detail-row">
+                <strong>Customer Name</strong>
+                <span>@Model.Name</span>
+            </div>
+
+            <div class="detail-row">
+                <strong>Email Address</strong>
+                <a href="mailto:@Model.Email">@Model.Email</a>
+            </div>
+
+            <div class="detail-row">
+                <strong>Subject</strong>
+                <span>@Model.Subject</span>
+            </div>
+
+            <div class="detail-row">
+                <strong>Submitted At</strong>
+                <span>@Model.SubmittedAt.ToLocalTime().ToString("dd MMM yyyy, hh:mm tt")</span>
+            </div>
+
+            <div class="detail-row">
+                <strong>Status</strong>
+
+                @if (Model.IsRead)
+                {
+                    <span class="support-status read">Read</span>
+                }
+                else
+                {
+                    <span class="support-status unread">Unread</span>
+                }
+            </div>
+
+            <div class="message-content">
+                <strong>Customer Message</strong>
+                <p>@Model.Message</p>
+            </div>
+
+            <div class="support-detail-actions">
+
+                
+<form asp-action="ToggleSupportMessageRead"
+      asp-controller="Admin"
+      method="post">
+
+    @Html.AntiForgeryToken()
+
+    <input type="hidden" name="id" value="@Model.Id" />
+
+    <button type="submit" class="support-read-btn">
+        @(Model.IsRead ? "Mark as Unread" : "Mark as Read")
+    </button>
+</form>
+
+
+                <form asp-action="DeleteSupportMessage"
+                      asp-controller="Admin"
+                      method="post"
+                      onsubmit="return confirm('Are you sure you want to delete this message?');">
+
+                    @Html.AntiForgeryToken()
+
+                    <input type="hidden" name="id" value="@Model.Id" />
+
+                    <button type="submit" class="support-delete-btn">
+                        Delete Message
+                    </button>
+                </form>
+
+                <a asp-action="SupportMessages"
+                   asp-controller="Admin"
+                   class="support-back-btn">
+                    Back to Messages
+                </a>
+
+            </div>
+
+        </div>
+    </div>
+</main>
+
+<style>
+    .support-detail-page {
+        max-width: 800px;
+        margin: 35px auto;
+    }
+
+    .support-detail-card {
+        margin-top: 25px;
+        padding: 30px;
+        background: #f8f8fb;
+        border-radius: 14px;
+    }
+
+    .detail-row {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 15px 0;
+        border-bottom: 1px solid #e5e5eb;
+    }
+
+    .detail-row strong {
+        min-width: 140px;
+    }
+
+    .message-content {
+        margin-top: 25px;
+    }
+
+    .message-content p {
+        margin-top: 12px;
+        padding: 18px;
+        background: white;
+        border-radius: 9px;
+        line-height: 1.7;
+        white-space: pre-wrap;
+        overflow-wrap: anywhere;
+    }
+
+    .support-status {
+        display: inline-block;
+        padding: 5px 11px;
+        border-radius: 20px;
+        font-size: 12px;
+        font-weight: 600;
+    }
+
+    .support-status.read {
+        background: #e5f5eb;
+        color: #247443;
+    }
+
+    .support-status.unread {
+        background: #fff0d9;
+        color: #986000;
+    }
+
+    .support-detail-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 25px;
+        align-items: center;
+    }
+
+    .support-read-btn,
+    .support-delete-btn,
+    .support-back-btn {
+        display: inline-block;
+        padding: 10px 15px;
+        border: none;
+        border-radius: 7px;
+        color: white;
+        text-decoration: none;
+        cursor: pointer;
+        font: inherit;
+    }
+
+    .support-read-btn {
+        background: #6354ed;
+    }
+
+    .support-delete-btn {
+        background: #dc3545;
+    }
+
+    .support-back-btn {
+        background: #687080;
+    }
+
+    @@media (max-width: 576px) {
+        .support-detail-card {
+            padding: 20px 15px;
+        }
+
+        .detail-row {
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .support-detail-actions {
+            flex-direction: column;
+            align-items: stretch;
+        }
+
+        .support-detail-actions form,
+        .support-detail-actions button,
+        .support-back-btn {
+            width: 100%;
+            box-sizing: border-box;
+            text-align: center;
+        }
+    }
+</style>

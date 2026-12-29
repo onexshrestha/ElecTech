@@ -1,3 +1,4 @@
+
 @model IEnumerable<Order>
 
 @{
@@ -28,6 +29,11 @@
                 <h2>@ViewBag.PendingCount</h2>
                 New orders
             </div>
+
+            <div class="simple-card">
+                <h2>@ViewBag.UnreadSupportCount</h2>
+                Unread support messages
+            </div>
         </div>
 
         <div class="admin-dashboard-actions">
@@ -37,6 +43,11 @@
 
             <a class="action-btn" asp-action="Orders">
                 Manage orders
+            </a>
+
+            <a class="action-btn" asp-action="SupportMessages">
+                Manage Support Messages
+                (@ViewBag.UnreadSupportCount unread)
             </a>
         </div>
 

@@ -20,6 +20,8 @@ public class AdminController(
         ViewBag.UserCount = await db.Users.CountAsync();
         ViewBag.PendingCount = await db.Orders.CountAsync(o => o.Status == "Placed");
 
+        ViewBag.UnreadSupportCount = await db.SupportMessages.CountAsync(m => !m.IsRead);
+
         return View(await db.Orders
             .Include(o => o.Items)
             .OrderByDescending(o => o.CreatedAt)
@@ -184,6 +186,62 @@ public class AdminController(
         }
 
         return RedirectToAction(nameof(Orders));
+    }
+
+    // View all customer support messages
+    public async Task<IActionResult> SupportMessages()
+    {
+        var messages = await db.SupportMessages
+            .OrderByDescending(m => m.SubmittedAt)
+            .ToListAsync();
+
+        return View(messages);
+    }
+
+    // View an individual support message
+    public async Task<IActionResult> SupportMessageDetails(int id)
+    {
+        var message = await db.SupportMessages.FindAsync(id);
+
+        if (message == null)
+            return NotFound();
+
+        return View(message);
+    }
+
+    // Mark a support message as read or unread
+
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> ToggleSupportMessageRead(int id)
+    {
+        var message = await db.SupportMessages.FindAsync(id);
+
+        if (message == null)
+            return NotFound();
+
+        message.IsRead = !message.IsRead;
+
+        await db.SaveChangesAsync();
+
+        return RedirectToAction(nameof(SupportMessageDetails), new { id });
+    }
+
+
+    // Delete a support message
+    [HttpPost]
+    [ValidateAntiForgeryToken]
+    public async Task<IActionResult> DeleteSupportMessage(int id)
+    {
+        var message = await db.SupportMessages.FindAsync(id);
+
+        if (message != null)
+        {
+            db.SupportMessages.Remove(message);
+            await db.SaveChangesAsync();
+        }
+
+        return RedirectToAction(nameof(SupportMessages));
     }
 
     private async Task Categories()

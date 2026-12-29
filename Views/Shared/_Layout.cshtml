@@ -12,7 +12,7 @@
 <body>
 <header class="topbar">
  <div class="announcement">⚡ Free delivery over Rs.14,900 · 30-day returns · Secure checkout</div>
- <div class="container top-links"><a asp-controller="Home" asp-action="Index">Help Center</a><a asp-controller="Orders" asp-action="Index">Track Order</a><partial name="_LoginPartial" /></div>
+ <div class="container top-links"><a asp-controller="Home" asp-action="HelpCenter">Help Center</a><a asp-controller="Orders" asp-action="Index">Track Order</a><partial name="_LoginPartial" /></div>
 </header>
 <nav class="navbar"><div class="container nav-inner">
  <button class="menu-btn" type="button" onclick="document.getElementById('sidebar')?.classList.toggle('open')">☰</button>
@@ -22,7 +22,13 @@
 </div></nav>
 @if (TempData["Message"] != null) { <div class="site-message">@TempData["Message"]</div> }
 @RenderBody()
-<footer><div class="container footer-grid"><div><div class="brand">ELEC<span>⚡</span>TECH</div><p>Smart electronics shopping made simple.</p></div><div><h4>Shop</h4><a asp-controller="Home" asp-action="Index">Categories</a><a asp-controller="Home" asp-action="Index">New arrivals</a></div><div><h4>Support</h4><span>Help Center</span><span>Shipping and returns</span></div><div><h4>Account</h4><a asp-area="Identity" asp-page="/Account/Login">Login</a><a asp-controller="Orders" asp-action="Index">My orders</a><a asp-controller="Admin" asp-action="Index">Admin</a></div></div><div class="copyright">© @DateTime.Now.Year ElecTech. Smart electronics shopping made simple.</div></footer>
+<footer><div class="container footer-grid"><div><div class="brand">ELEC<span>⚡</span>TECH</div><p>Smart electronics shopping made simple.</p></div><div><h4>Shop</h4><a asp-controller="Home" asp-action="Index">Categories</a><a asp-controller="Home" asp-action="Index">New arrivals</a></div>
+            <div>
+                <h4>Support</h4>
+                <a asp-controller="Home" asp-action="HelpCenter">Help Center</a>
+                <a asp-controller="Home" asp-action="ShippingReturns">Shipping and returns</a>
+            </div>
+<div><h4>Account</h4><a asp-area="Identity" asp-page="/Account/Login">Login</a><a asp-controller="Orders" asp-action="Index">My orders</a><a asp-controller="Admin" asp-action="Index">Admin</a></div></div><div class="copyright">© @DateTime.Now.Year ElecTech. Smart electronics shopping made simple.</div></footer>
 <script src="~/js/site.js" asp-append-version="true"></script>
 @await RenderSectionAsync("Scripts", required: false)
 </body></html>
