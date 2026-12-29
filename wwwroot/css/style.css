@@ -165,38 +165,44 @@ button {
 
 .nav-actions {
     display: flex;
-
-    gap: 6px;
+    align-items: center;
+    justify-content: center;
+    gap: 14px;
+    white-space: nowrap;
+    height: 100%;
 }
 
-.nav-actions button {
-    position: relative;
+    .nav-actions a {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 4px;
+        padding: 9px 0;
+        margin: 0;
+        line-height: 1;
+        text-decoration: underline;
+        color: #30323a;
+        white-space: nowrap;
+    }
 
-    border: 0;
+    .nav-actions button {
+        position: relative;
+        border: 0;
+        background: none;
+        padding: 9px;
+        color: #30323a;
+    }
 
-    background: none;
-
-    padding: 9px;
-
-    color: #30323a;
-}
-
-.nav-actions b {
-    position: absolute;
-
-    top: 1px;
-    right: 0;
-
-    background: var(--accent);
-
-    color: white;
-
-    font-size: 9px;
-
-    border-radius: 20px;
-
-    padding: 2px 5px;
-}
+    .nav-actions b {
+        position: absolute;
+        top: 1px;
+        right: 0;
+        background: var(--accent);
+        color: white;
+        font-size: 9px;
+        border-radius: 20px;
+        padding: 2px 5px;
+    }
 
 
 /* =========================================
